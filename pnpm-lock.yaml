@@ -297,7 +297,7 @@ importers:
         specifier: ^10.1.1
         version: 10.1.1(react@19.2.8)
       valibot:
-        specifier: ^1.4.0
+        specifier: ^1.4.2
         version: 1.4.2(typescript@6.0.3)
     devDependencies:
       '@tanstack/react-query':
@@ -415,6 +415,52 @@ importers:
       '@angee/ui':
         specifier: workspace:*
         version: link:../../../../../angee-react/ui
+    devDependencies:
+      '@tanstack/react-router':
+        specifier: ^1.170.16
+        version: 1.170.28(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@testing-library/react':
+        specifier: ^16.1.0
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@types/react':
+        specifier: ^19.2.17
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.2.3
+        version: 19.2.4(@types/react@19.2.18)
+      happy-dom:
+        specifier: ^20.10.6
+        version: 20.11.2
+      react:
+        specifier: ^19.2.7
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.2.7
+        version: 19.2.8(react@19.2.8)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^4.1.9
+        version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
+
+  addons/angee/intake/web:
+    dependencies:
+      '@angee/app':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/app
+      '@angee/projects':
+        specifier: workspace:*
+        version: link:../../projects/web
+      '@angee/refine':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/refine
+      '@angee/ui':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/ui
+      lucide-react:
+        specifier: ^1.21.0
+        version: 1.31.0(react@19.2.8)
     devDependencies:
       '@tanstack/react-router':
         specifier: ^1.170.16
@@ -919,6 +965,52 @@ importers:
         specifier: ^4.1.9
         version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
 
+  addons/angee/portfolio/web:
+    dependencies:
+      '@angee/app':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/app
+      '@angee/projects':
+        specifier: workspace:*
+        version: link:../../projects/web
+      '@angee/refine':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/refine
+      '@angee/ui':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/ui
+      lucide-react:
+        specifier: ^1.21.0
+        version: 1.31.0(react@19.2.8)
+    devDependencies:
+      '@tanstack/react-router':
+        specifier: ^1.170.16
+        version: 1.170.28(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@testing-library/react':
+        specifier: ^16.1.0
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@types/react':
+        specifier: ^19.2.17
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.2.3
+        version: 19.2.4(@types/react@19.2.18)
+      happy-dom:
+        specifier: ^20.10.6
+        version: 20.11.2
+      react:
+        specifier: ^19.2.7
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.2.7
+        version: 19.2.8(react@19.2.8)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^4.1.9
+        version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
+
   addons/angee/posts/web:
     dependencies:
       '@angee/app':
@@ -933,6 +1025,107 @@ importers:
       '@angee/ui':
         specifier: workspace:*
         version: link:../../../../../angee-react/ui
+      lucide-react:
+        specifier: ^1.21.0
+        version: 1.31.0(react@19.2.8)
+    devDependencies:
+      '@tanstack/react-router':
+        specifier: ^1.170.16
+        version: 1.170.28(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@testing-library/react':
+        specifier: ^16.1.0
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@types/react':
+        specifier: ^19.2.17
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.2.3
+        version: 19.2.4(@types/react@19.2.18)
+      happy-dom:
+        specifier: ^20.10.6
+        version: 20.11.2
+      react:
+        specifier: ^19.2.7
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.2.7
+        version: 19.2.8(react@19.2.8)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^4.1.9
+        version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
+
+  addons/angee/projects/web:
+    dependencies:
+      '@angee/app':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/app
+      '@angee/messaging':
+        specifier: workspace:*
+        version: link:../../messaging/web
+      '@angee/refine':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/refine
+      '@angee/ui':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/ui
+      lucide-react:
+        specifier: ^1.21.0
+        version: 1.31.0(react@19.2.8)
+    devDependencies:
+      '@tanstack/react-router':
+        specifier: ^1.170.16
+        version: 1.170.28(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@testing-library/react':
+        specifier: ^16.1.0
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@types/react':
+        specifier: ^19.2.17
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.2.3
+        version: 19.2.4(@types/react@19.2.18)
+      happy-dom:
+        specifier: ^20.10.6
+        version: 20.11.2
+      react:
+        specifier: ^19.2.7
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.2.7
+        version: 19.2.8(react@19.2.8)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^4.1.9
+        version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
+
+  addons/angee/proposals/web:
+    dependencies:
+      '@angee/app':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/app
+      '@angee/metadata':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/metadata
+      '@angee/money':
+        specifier: workspace:*
+        version: link:../../money/web
+      '@angee/projects':
+        specifier: workspace:*
+        version: link:../../projects/web
+      '@angee/refine':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/refine
+      '@angee/ui':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/ui
+      '@refinedev/core':
+        specifier: ^5.0.12
+        version: 5.0.12(@tanstack/react-query@5.101.4(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       lucide-react:
         specifier: ^1.21.0
         version: 1.31.0(react@19.2.8)
@@ -1188,6 +1381,52 @@ importers:
       '@angee/app':
         specifier: workspace:*
         version: link:../../../../../angee-react/app
+      '@angee/refine':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/refine
+      '@angee/ui':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/ui
+      lucide-react:
+        specifier: ^1.21.0
+        version: 1.31.0(react@19.2.8)
+    devDependencies:
+      '@tanstack/react-router':
+        specifier: ^1.170.16
+        version: 1.170.28(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@testing-library/react':
+        specifier: ^16.1.0
+        version: 16.3.2(@testing-library/dom@10.4.1)(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@types/react':
+        specifier: ^19.2.17
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.2.3
+        version: 19.2.4(@types/react@19.2.18)
+      happy-dom:
+        specifier: ^20.10.6
+        version: 20.11.2
+      react:
+        specifier: ^19.2.7
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.2.7
+        version: 19.2.8(react@19.2.8)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^4.1.9
+        version: 4.1.10(@types/node@26.2.0)(happy-dom@20.11.2)(vite@8.2.1(@types/node@26.2.0)(jiti@2.7.0)(yaml@2.9.0))
+
+  addons/angee/work/web:
+    dependencies:
+      '@angee/app':
+        specifier: workspace:*
+        version: link:../../../../../angee-react/app
+      '@angee/projects':
+        specifier: workspace:*
+        version: link:../../projects/web
       '@angee/refine':
         specifier: workspace:*
         version: link:../../../../../angee-react/refine

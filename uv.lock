@@ -42,10 +42,13 @@ dependencies = [
 addons = [
     { name = "anthropic" },
     { name = "authlib" },
+    { name = "channels" },
+    { name = "channels-redis" },
     { name = "croniter" },
     { name = "django-anymail" },
     { name = "django-axes" },
     { name = "django-import-export" },
+    { name = "django-zed-rebac", extra = ["strawberry-django"] },
     { name = "fastmcp" },
     { name = "httpcore" },
     { name = "httpx" },
@@ -55,6 +58,7 @@ addons = [
     { name = "mcp" },
     { name = "openai" },
     { name = "phonenumbers" },
+    { name = "pydantic" },
     { name = "pydantic-ai-slim", extra = ["anthropic", "mcp", "openai"] },
     { name = "pyjwt", extra = ["crypto"] },
     { name = "python-dateutil" },
@@ -63,6 +67,10 @@ addons = [
     { name = "qrcode", extra = ["pil"] },
     { name = "ruamel-yaml" },
     { name = "slack-sdk" },
+    { name = "strawberry-django-aggregates" },
+    { name = "strawberry-django-hasura" },
+    { name = "strawberry-graphql" },
+    { name = "strawberry-graphql-django" },
     { name = "tablib" },
     { name = "vobject" },
 ]
@@ -81,10 +89,13 @@ requires-dist = [{ name = "django-angee", extras = ["postgres"], editable = "../
 addons = [
     { name = "anthropic", specifier = ">=0.109.2" },
     { name = "authlib", specifier = ">=1.7.2" },
+    { name = "channels", specifier = ">=4.0" },
+    { name = "channels-redis", specifier = ">=4.2" },
     { name = "croniter", specifier = ">=6.0" },
     { name = "django-anymail", specifier = ">=15.1" },
     { name = "django-axes", specifier = ">=8.0" },
     { name = "django-import-export", specifier = ">=4.3" },
+    { name = "django-zed-rebac", extras = ["strawberry-django"], specifier = ">=0.14" },
     { name = "fastmcp", specifier = ">=3.4.2,<4" },
     { name = "httpcore", specifier = ">=1.0,<2" },
     { name = "httpx", specifier = ">=0.28.1,<0.29" },
@@ -94,6 +105,7 @@ addons = [
     { name = "mcp", specifier = ">=1.2" },
     { name = "openai", specifier = ">=2.43.0" },
     { name = "phonenumbers", specifier = ">=9.0" },
+    { name = "pydantic", specifier = ">=2.13" },
     { name = "pydantic-ai-slim", extras = ["anthropic", "mcp", "openai"], specifier = ">=2.13" },
     { name = "pyjwt", extras = ["crypto"], specifier = ">=2.12" },
     { name = "python-dateutil", specifier = ">=2.9" },
@@ -102,6 +114,10 @@ addons = [
     { name = "qrcode", extras = ["pil"], specifier = ">=8.2" },
     { name = "ruamel-yaml", specifier = ">=0.18" },
     { name = "slack-sdk", specifier = ">=3.43.0" },
+    { name = "strawberry-django-aggregates", specifier = ">=0.10.0" },
+    { name = "strawberry-django-hasura", specifier = ">=0.6.0" },
+    { name = "strawberry-graphql", git = "https://github.com/ang-ee/strawberry.git?rev=e4fa3198f704d81b3ca96b6dcac75420c5fee516" },
+    { name = "strawberry-graphql-django", specifier = ">=0.86.7" },
     { name = "tablib", specifier = ">=3" },
     { name = "vobject", specifier = ">=0.9.9" },
 ]
@@ -703,7 +719,6 @@ source = { editable = "../angee-django" }
 dependencies = [
     { name = "celery", extra = ["redis"] },
     { name = "channels" },
-    { name = "channels-redis" },
     { name = "cryptography" },
     { name = "django" },
     { name = "django-choices-field" },
@@ -712,15 +727,8 @@ dependencies = [
     { name = "django-simple-history" },
     { name = "django-sqids" },
     { name = "django-yamlconf" },
-    { name = "django-zed-rebac", extra = ["strawberry-django"] },
-    { name = "fastmcp" },
+    { name = "django-zed-rebac" },
     { name = "hatch-angee" },
-    { name = "mcp" },
-    { name = "pydantic" },
-    { name = "strawberry-django-aggregates" },
-    { name = "strawberry-django-hasura" },
-    { name = "strawberry-graphql" },
-    { name = "strawberry-graphql-django" },
     { name = "uvicorn", extra = ["standard"] },
 ]
 
@@ -733,7 +741,6 @@ postgres = [
 requires-dist = [
     { name = "celery", extras = ["redis"], specifier = ">=5.5" },
     { name = "channels", specifier = ">=4.0" },
-    { name = "channels-redis", specifier = ">=4.2" },
     { name = "cryptography", specifier = ">=44" },
     { name = "django", specifier = ">=6.0,<6.1" },
     { name = "django-choices-field", specifier = ">=4.0.0" },
@@ -742,16 +749,9 @@ requires-dist = [
     { name = "django-simple-history", specifier = ">=3.7" },
     { name = "django-sqids", specifier = ">=0.1" },
     { name = "django-yamlconf", specifier = ">=1.5.0" },
-    { name = "django-zed-rebac", extras = ["strawberry-django"], specifier = ">=0.14" },
-    { name = "fastmcp", specifier = ">=3.4.2,<4" },
+    { name = "django-zed-rebac", specifier = ">=0.14" },
     { name = "hatch-angee", specifier = ">=0.2.1" },
-    { name = "mcp", specifier = ">=1.2" },
     { name = "psycopg", extras = ["binary"], marker = "extra == 'postgres'", specifier = ">=3.2" },
-    { name = "pydantic", specifier = ">=2.13" },
-    { name = "strawberry-django-aggregates", specifier = ">=0.10.0" },
-    { name = "strawberry-django-hasura", specifier = ">=0.6.0" },
-    { name = "strawberry-graphql", git = "https://github.com/ang-ee/strawberry.git?branch=codex%2Finput-object-extensions" },
-    { name = "strawberry-graphql-django", specifier = ">=0.86.7" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.30" },
 ]
 provides-extras = ["postgres"]
@@ -2373,7 +2373,7 @@ wheels = [
 [[package]]
 name = "strawberry-graphql"
 version = "0.324.0"
-source = { git = "https://github.com/ang-ee/strawberry.git?branch=codex%2Finput-object-extensions#e4fa3198f704d81b3ca96b6dcac75420c5fee516" }
+source = { git = "https://github.com/ang-ee/strawberry.git?rev=e4fa3198f704d81b3ca96b6dcac75420c5fee516#e4fa3198f704d81b3ca96b6dcac75420c5fee516" }
 dependencies = [
     { name = "cross-web" },
     { name = "graphql-core" },

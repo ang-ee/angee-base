@@ -84,6 +84,11 @@ exclude = [
   ".venv",
   "node_modules",
   "**/runtime",
+  # Runtime-migration sources are digest-pinned once materialized
+  # (angee/compose/migrations.py records their sha256 in the emitted
+  # migration and refuses drift) — mechanical reformatting breaks composed
+  # hosts, so lint never touches them.
+  "**/runtime_migrations",
 ]
 
 [tool.ruff.lint]
